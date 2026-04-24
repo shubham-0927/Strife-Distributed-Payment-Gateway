@@ -1,0 +1,13 @@
+Q can we have more than 1 gateway_servers?
+Q is gateway_servers storing client- bank information?
+
+# Modify:
+-> To store password use hash(pass+ nounce) for sec.
+-> Logs in gateways service for faults
+-> 1 user can connect to multiple banks
+-> History
+-> GUI
+-> multiple gateways
+-> 2PC
+-> froud detectedtoiusing user trasaction history (anomaly alert)
+-> conversion rate for multi national trasaction

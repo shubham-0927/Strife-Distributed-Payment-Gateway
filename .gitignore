@@ -1,0 +1,77 @@
+# ==============================
+# Go build artifacts
+# ==============================
+bin/
+build/
+dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary
+*.test
+
+# Coverage files
+*.out
+coverage.*
+
+# ==============================
+# Go modules
+# ==============================
+vendor/
+
+# ==============================
+# Protobuf generated files (optional)
+# Uncomment if you DON'T want to commit generated code
+# ==============================
+# *.pb.go
+
+# ==============================
+# Logs
+# ==============================
+*.log
+logs/
+tmp/
+*.tmp
+
+# ==============================
+# Environment files (IMPORTANT)
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# OS files
+# ==============================
+.DS_Store
+Thumbs.db
+
+# ==============================
+# IDE / Editor
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==============================
+# Certificates / Secrets
+# ==============================
+*.pem
+*.key
+*.crt
+certificates/
+secrets/
+
+# ==============================
+# Docker (if used later)
+# ==============================
+docker-compose.override.yml
+
+# ==============================
+# Misc
+# ==============================
+node_modules/
